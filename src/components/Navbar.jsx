@@ -17,12 +17,12 @@ const Navbar = () => {
         
         {/* LOGO SECTION */}
         <a href="#home" className="flex items-center gap-3 group">
-          {/* Note: %20 handles the space in your filename 'EAP icon.png' */}
+          {/* This points to public/logo.png */}
           <img 
-            src="/EAP%20icon.png" 
+            src="/logo.png" 
             alt="EAP Logo" 
             className="h-10 md:h-12 w-auto object-contain transition-transform group-hover:scale-105" 
-            onError={(e) => { e.target.style.display='none'; }} 
+            onError={(e) => { e.target.style.display='none'; }} // Hides broken icon if file isn't there yet
           />
           <div className="flex flex-col leading-none">
             <span className="text-lg md:text-xl font-poppins font-black tracking-tighter text-brandBlue uppercase">
@@ -45,6 +45,7 @@ const Navbar = () => {
               {link.name}
             </a>
           ))}
+          {/* Added a CTA Button for professional look */}
           <a 
             href="#contact" 
             className="bg-brandBlue text-white px-5 py-2.5 rounded text-xs font-bold uppercase tracking-wider hover:bg-brandGold transition-all"
@@ -76,7 +77,7 @@ const Navbar = () => {
                 key={link.name} 
                 href={link.href} 
                 onClick={() => setIsOpen(false)} 
-                className="font-poppins font-bold uppercase text-sm tracking-widest text-brandBlue py-2 border-b border-slate-50 last:border-none"
+                cl assName="font-poppins font-bold uppercase text-sm tracking-widest text-brandBlue py-2 border-b border-slate-50 last:border-none"
               >
                 {link.name}
               </a>
