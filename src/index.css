@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:wght@100..900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /* 1. Set the default font for the whole site (Body text) */
+  body {
+    font-family: 'Poppins', sans-serif;
+    @apply text-slate-800 antialiased;
+  }
+
+  /* 2. Set the 'Fanciful' font for ALL headers automatically */
+  h1, h2, h3, h4, .font-fancy {
+    font-family: 'Playfair Display', serif;
+  }
+}
+
+/* 3. Create a specific class if you only want it in one spot */
+.poppins-header {
+  font-family: 'Poppins', sans-serif !important;
+}
