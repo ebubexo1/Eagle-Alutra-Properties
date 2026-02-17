@@ -1,28 +1,31 @@
 import React, { useState } from 'react';
+import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { HiMenuAlt3, HiX } from 'react-icons/hi';
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
   const links = [
-    { name: 'Home', href: '#home' },
-    { name: 'About', href: '#about' },
-    { name: 'Projects', href: '#projects' },
-    { name: 'Contact', href: '#contact' }
+    { name: 'Home', href: '/' },
+    { name: 'About', href: '/about' },
+    { name: 'Projects', href: '/projects' },
+    { name: 'Contact', href: '/contact' }
   ];
 
   return (
     <nav className="fixed w-full z-50 bg-white/95 backdrop-blur-sm shadow-sm h-20 flex items-center">
       <div className="max-w-7xl mx-auto px-6 w-full flex justify-between items-center">
         
-        {/* LOGO SECTION */}
-        <a href="#home" className="flex items-center gap-3 group">
-          {/* Note: %20 handles the space in your filename 'EAP icon.png' */}
+        {/* LOGO SECTION - FIXED PATH */}
+        <Link to="/" className="flex items-center gap-3 group">
           <img 
-            src="/EAP%20icon.png" 
+            src="logo.png" 
             alt="EAP Logo" 
             className="h-10 md:h-12 w-auto object-contain transition-transform group-hover:scale-105" 
-            onError={(e) => { e.target.style.display='none'; }} 
+            onError={(e) => { 
+              console.error("Logo failed to load at:", e.target.src);
+              // Fallback: If image fails, show a placeholder or just the text
+            }} 
           />
           <div className="flex flex-col leading-none">
             <span className="text-lg md:text-xl font-poppins font-black tracking-tighter text-brandBlue uppercase">
@@ -32,25 +35,25 @@ const Navbar = () => {
               Properties
             </span>
           </div>
-        </a>
+        </Link>
 
         {/* Desktop Navigation */}
         <div className="hidden md:flex items-center space-x-8">
           {links.map(link => (
-            <a 
+            <Link 
               key={link.name} 
-              href={link.href} 
+              to={link.href} 
               className="font-poppins font-bold text-xs uppercase tracking-widest text-slate-700 hover:text-brandGold transition-colors"
             >
               {link.name}
-            </a>
+            </Link>
           ))}
-          <a 
-            href="#contact" 
+          <Link 
+            to="/contact" 
             className="bg-brandBlue text-white px-5 py-2.5 rounded text-xs font-bold uppercase tracking-wider hover:bg-brandGold transition-all"
           >
             Enquire Now
-          </a>
+          </Link>
         </div>
 
         {/* Mobile Toggle */}
@@ -72,14 +75,14 @@ const Navbar = () => {
             className="absolute top-20 left-0 w-full bg-white border-b border-slate-100 p-6 flex flex-col space-y-4 md:hidden shadow-xl overflow-hidden"
           >
             {links.map(link => (
-              <a 
+              <Link 
                 key={link.name} 
-                href={link.href} 
+                to={link.href} 
                 onClick={() => setIsOpen(false)} 
                 className="font-poppins font-bold uppercase text-sm tracking-widest text-brandBlue py-2 border-b border-slate-50 last:border-none"
               >
                 {link.name}
-              </a>
+              </Link>
             ))}
           </motion.div>
         )}

@@ -22,13 +22,30 @@ export const projects = [
 ];
 
 export const coreValues = [
-  { title: "What Eagles Altura Properties Stands For", desc: "Trust & Documentation Excellence\n\nAt EAP, documentation comes first.\nEvery Property we offerundergoes:\n\n .Proper title verification\n.Legal review\n.Transparent allocation and documentation processes\n\nThis documentation-first philosophy positions Eagle Altura Properties as a safe and reliable entry point for first-time buyers,cooperative groups, and diaspora ivestors"},
-  { title: "Integrity-Led Operations", desc: "Integrity is non-negotiable.\nWe operate with zero tolerance for:\n.Fraudulent Practices\nHidden charges\nMisrepresentation or inflated promise\n\nEvery transaction is governed by clear contracts, and open communication, ensuring that our client always know what theyare paying for and why." },
-  { title: "Long-Term Value Creation", desc: "Rather than Quick land flips,Eagles Altura Properties focuses on sustainable value creation throung:\n\n.Strategic land selection in growth corridors\nWell-structured estate layouts\nPhased development planning\n\nThis approach ensures steady appreciation, future Usability, and long-term investment security for our clients." },
-  { title: "Accessibility & Inclusive Ownership", desc: "EAP is intentionally structured to make Property Ownership achievable for a wide range of buyers, including:\n\n.Midde-income earners\n.Young families planning future homes\n.Cooperative groups and associations\n.Faith-based organizations\n.Diaspora Nigerians seeking trusted investment channels\n\nThrough flexible payment plans and transparent pricing, we remove unnecessary barriers without compromising documentation integrity." },
-  {title: "Community-Centered Development", desc: " We go beyound selling plots of lands.\nEagles Altura Properties is committed to developing orderly, peaceful, and livable communities\nthat support:\n.Family life\nFuture housing development\nLong-term community growth\nGenerational waealth creation\n\nOur estates are designed with the future in mind"},
-  {title: "Our Core Values", desc: ".Integrity-Honesty and accountability in every transaction\n.Transparency-Clear pricing, documentation, and process\nExcellence-Professional standards at every level"},
-  {title: "Our Brand Promise", desc: "At Eagle Altura Properties, we promise to:\n.Deliver only genuine, verifiable properties\n.Operate with professionalism and transparency\n.Protect our clients investments\n.Buils estate that grows in value overtime\n\nWhen you invest with Eagless Altura Properties, you are not just buying land-you are securing your future."},
+  { 
+    title: "Trust & Documentation Excellence", 
+    desc: "At EAP, documentation comes first. Every property we offer undergoes proper title verification and legal review. Our transparent allocation process positions Eagles Altura Properties as a safe entry point for first-time buyers, cooperative groups, and diaspora investors."
+  },
+  { 
+    title: "Integrity-Led Operations", 
+    desc: "Integrity is non-negotiable. We operate with zero tolerance for fraudulent practices, hidden charges, or misrepresented promises. Every transaction is governed by clear contracts and open communication." 
+  },
+  { 
+    title: "Long-Term Value Creation", 
+    desc: "Rather than quick land flips, we focus on sustainable value through strategic selection in growth corridors, well-structured layouts, and phased development planning to ensure steady appreciation." 
+  },
+  { 
+    title: "Inclusive Ownership", 
+    desc: "We make property ownership achievable for middle-income earners, young families, and diaspora Nigerians through flexible payment plans and transparent pricing without compromising integrity." 
+  },
+  {
+    title: "Community-Centered Development", 
+    desc: "We go beyond selling plots. We are committed to developing orderly, peaceful, and livable communities designed with the future in mind to support generational wealth creation."
+  },
+  {
+    title: "Our Brand Promise", 
+    desc: "We promise to deliver only genuine, verifiable properties and protect our clients' investments. When you invest with us, you aren't just buying land—you are securing your future."
+  },
 ];
 
 // Added default export as requested
